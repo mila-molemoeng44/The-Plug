@@ -1,0 +1,236 @@
+<html>
+<head>
+<style>
+*{
+box-sizing: border-box;
+}
+body{
+margin: 0;
+font-family: Comic Sans, monospace;
+font-size:12px;
+}
+#myVideo{
+position: fixed;
+right:0;
+bottom: 0;
+min-width: 100%;
+min-height: 100%;
+    z-index:-1;
+}
+
+.content{
+position: relative;
+background: rgba(0, 0, 0, 0.5);
+color: rgba(0, 0, 0, 0.5);
+width: 100%;
+padding:20px;
+}
+.topnav{
+overflow: hidden;
+display:block;
+position:relative;
+
+
+}
+.topnav a{
+background-color: rgba(0, 0, 0, 0.5);
+font-family:Comic Sans, monospace;
+padding: 32px 64px;
+float:left;
+text-decoration: none;
+color: white;
+
+}
+.topnav a:hover{
+background-color: white;
+color: grey;
+
+}
+.header{
+position: relative;
+
+}
+.card{
+background-color: white;
+
+}
+    .card:hover{
+    color: black;
+    }
+    .footer{
+    display: block;
+    background-color: rgba(0,0,0,0.5);
+        text-align: center;
+        color: white;
+        
+    }
+    .row::after{
+    content: "";
+        clear: both;
+        display: table;
+    }
+    .column{
+    float: left;
+        width: 33.33%;
+        padding:9px;
+    }
+     .container {
+      grid-column: 1 / -1;
+      grid-gap: 36px;
+      display: grid;
+      grid-template-columns: 200px auto;
+      align-items: flex-start;
+      flex-direction: column;
+
+    }
+
+    .content {
+      position: relative;
+      background: rgba(0, 0, 0, 0.5);
+      color: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+    }
+
+    .card {
+      background-color: white;
+    }
+
+
+    .sidenav {
+      height: 100%;
+      z-index: 0;
+      top: 0;
+      left: 0;
+      background-color: rgba(0, 0, 0, 0.2);
+      overflow-x: hidden;
+      padding-top: 20px;
+    }
+
+    .sidenav a {
+      padding: 6px 8px 6px 16px;
+      text-decoration: none;
+      font-size: 25px;
+      color: white;
+      display: block;
+    }
+
+    .sidenav a:hover {
+      color: yellow;
+    }
+
+    .main {
+      font-size: 28px;
+      padding: 1px 10px;
+
+
+    }
+
+    @media screen and (max-height: 450px) {
+      .sidenav {
+        padding-top: 15px;
+      }
+
+      .sidenav a {
+        font-size: 18px
+      }
+    }
+    .show{display: block;}
+
+  
+   
+    a:link{
+color: white;
+text-decoration: none;
+}
+a:visited{
+color: white;
+text-decoration: none;
+}
+a:hover{
+color: yellow;
+text-decoration: none;
+}
+a:active{
+color: white;
+text-decoration: none;
+}
+.dropbtn {
+background-color: rgba(0,0,0,0.5); 
+color: white;
+padding: 16px 32px;
+font-size: 14px;
+border: none;
+} 
+.dropdown{
+position: relative;
+display: inline;
+}
+.dropdown-content{
+display: none;
+position: absolute;
+background-color: rgba(0,0,0,0.7);
+z-index: 1;
+min-width: 160px;
+box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.5);
+
+
+
+}
+
+</style>
+</head>
+<body>
+<video autoplay muted loop id="myVideo"><source src="School.mp4" type="video/mp4">Your browser does not support HTML5 video</video>
+<div class = "header">
+
+<div class="topnav">
+
+<a href="Home.html">Home</a>
+<a href="About .html">About</a>
+<a href="DaddyChillOrigin.html">The Past Papers</a>
+<a href="Pastpapers.html">The Tutors</a>
+<a href= "Videos.html">The Blog</a>
+<a href= "Blog.html">The Team</a>
+    </div>
+
+
+</div>
+
+<h1 style ="color: white; background-color: rgba(0,0,0,0.5); font-size: 52px;display: inline;">The Plug</h1>
+<br/><br/><br/>
+<div class= "container">
+<div class = "sidenav">
+<h1 style = "color: white; font-size: 36px;">The Side notes:</h1>
+<a href = " ">Latest Blog Posts</a>
+<a href = " ">Interviews</a>
+
+</div>
+<div class = "main">
+<div class = "content">
+<div class = "card">
+<h1 style = "font-size: 36px">What we're About...</h1>
+<p>The Plug is about helping the South AFrican youth survive and thrive at highschool as well as giving them the access and means to accesible school resources to thrive in any subject in which they participate.The plug was made to help you, the learner,  the student, the person.</p>
+</div>
+</div>
+<br/><br/><br/>
+
+</div>
+</div>
+<div class = "footer">
+<h1 style = "font-size: 36px; ">The Socials</h1>
+<div class = "row">
+<div class = "column">
+<img src = "Insta.png" style = "width:50px;">
+</div>
+<div class = "column">
+<img src = "Facebook.png" style = "width:50px;">
+</div>
+<div class = "column">
+<img src = "Twitter.png" style = "width: 50px;" >
+</div>
+</div>
+</div>
+
+
+</body>
+</html>
